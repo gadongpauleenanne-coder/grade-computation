@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Computation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="box">
+        <h2>Lecture:</h2>
+
+        <label>Attendance (25%)</label>
+        <input id="attendance" type="number" placeholder="Enter attendance score">
+
+        <label>Quiz (25%)</label>
+        <input id="quiz" type="number" placeholder="Enter quiz score">
+
+        <label>Exam (50%)</label>
+        <input id="exam" type="number" placeholder="Enter exam score">
+
+        <button onclick="compute()">Compute</button>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
